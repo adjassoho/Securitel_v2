@@ -5,13 +5,13 @@ Plateforme de sécurisation des téléphones portables contre le vol, la perte e
 ## 🚀 Démarrage rapide
 
 ### Prérequis
-- Node.js 18+ 
+- Node.js 18+
 - npm ou yarn
 
 ### Installation
 ```bash
 # Cloner le repository
-git clone [votre-repo]
+git clone https://github.com/adjassoho/Securitel_v2.git
 cd securitel_v2
 
 # Installer les dépendances
@@ -110,7 +110,8 @@ securitel_v2/
 ## 📞 Support
 
 - Email : contact@securitel.bj
-- WhatsApp : +229 XX XX XX XX
+- Site web : https://securitel-v2.vercel.app
+- GitHub : https://github.com/adjassoho
 
 ## 📝 Licence
 
